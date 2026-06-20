@@ -1,0 +1,249 @@
+<!DOCTYPE html>
+
+<html class="light" lang="vi"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>Tổng kết &amp; Suy ngẫm | Dr. Julian Thorne</title>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@600;700&amp;family=Plus+Jakarta+Sans:wght@400;600;700&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<script id="tailwind-config">tailwind.config = {darkMode: "class", theme: {extend: {colors: {"on-tertiary": "#ffffff", "inverse-surface": "#422a26", "on-tertiary-fixed": "#002204", "on-secondary-container": "#783c28", error: "#ba1a1a", "secondary-fixed-dim": "#ffb59e", "on-tertiary-container": "#00350a", "on-error-container": "#93000a", "surface-container": "#ffe9e5", "surface-container-highest": "#ffdad4", "surface-container-high": "#ffe2dd", "on-secondary": "#ffffff", "on-surface": "#2b1613", "on-background": "#2b1613", "tertiary-container": "#3ca846", "inverse-on-surface": "#ffedea", tertiary: "#006e1e", "secondary-fixed": "#ffdbd0", "on-error": "#ffffff", "surface-bright": "#fff8f6", "inverse-primary": "#ffb1c5", background: "#fff8f6", "on-primary-fixed-variant": "#8b0e45", "surface-tint": "#ab2c5d", "primary-fixed-dim": "#ffb1c5", "surface-variant": "#ffdad4", "on-secondary-fixed-variant": "#713623", "error-container": "#ffdad6", "surface-dim": "#f8d1cb", surface: "#fff8f6", "primary-fixed": "#ffd9e1", "secondary-container": "#fdaa90", "primary-container": "#f06292", "tertiary-fixed-dim": "#72dd74", primary: "#ab2c5d", "on-tertiary-fixed-variant": "#005314", outline: "#8a7176", "surface-container-lowest": "#ffffff", "on-primary": "#ffffff", secondary: "#8d4d38", "surface-container-low": "#fff0ee", "outline-variant": "#ddbfc5", "on-primary-fixed": "#3f001b", "on-surface-variant": "#574146", "on-primary-container": "#5e002b", "on-secondary-fixed": "#390c01", "tertiary-fixed": "#8efa8d"}, borderRadius: {DEFAULT: "0.25rem", lg: "0.5rem", xl: "0.75rem", full: "9999px"}, spacing: {base: "8px", "container-max": "1200px", gutter: "24px", margin: "32px"}, fontFamily: {"body-lg": ["Plus Jakarta Sans"], "headline-md": ["Playfair Display"], "headline-lg": ["Playfair Display"], "label-sm": ["Plus Jakarta Sans"], display: ["Playfair Display"], "headline-lg-mobile": ["Playfair Display"], "body-md": ["Plus Jakarta Sans"], "label-lg": ["Plus Jakarta Sans"], headline: ["Playfair Display"], body: ["Plus Jakarta Sans"], label: ["Plus Jakarta Sans"]}, fontSize: {"body-lg": ["18px", {lineHeight: "1.6", fontWeight: "400"}], "headline-md": ["24px", {lineHeight: "1.3", fontWeight: "600"}], "headline-lg": ["32px", {lineHeight: "1.2", fontWeight: "700"}], "label-sm": ["12px", {lineHeight: "1.2", letterSpacing: "0.08em", fontWeight: "700"}], display: ["48px", {lineHeight: "1.1", fontWeight: "700"}], "headline-lg-mobile": ["28px", {lineHeight: "1.2", fontWeight: "700"}], "body-md": ["16px", {lineHeight: "1.6", fontWeight: "400"}], "label-lg": ["14px", {lineHeight: "1.4", letterSpacing: "0.05em", fontWeight: "600"}]}}}};</script>
+<style>
+        .dot-grid {
+            background-image: radial-gradient(#3e2723 1px, transparent 1px);
+            background-size: 24px 24px;
+            opacity: 0.05;
+        }
+        .washi-tape {
+            background: repeating-linear-gradient(45deg, #ffab91, #ffab91 10px, #ffbeaa 10px, #ffbeaa 20px);
+            opacity: 0.8;
+            transform: rotate(-1deg);
+        }
+        .paper-shadow {
+            box-shadow: 0px 4px 20px rgba(62, 39, 35, 0.05);
+        }
+        .material-symbols-outlined {
+            font-variation-settings: 'FILL' 0, 'wght' 400, 'GRAD' 0, 'opsz' 24;
+        }
+        .active-tab-indicator {
+            position: absolute;
+            right: 0;
+            top: 50%;
+            transform: translateY(-50%);
+            width: 4px;
+            height: 60%;
+            background-color: #ab2c5d;
+            border-radius: 4px 0 0 4px;
+        }
+    </style>
+</head>
+<body class="bg-surface-container-low text-on-surface font-body-md overflow-x-hidden">
+<!-- Side Navigation Shell -->
+<aside class="h-screen w-64 fixed left-0 top-0 border-r border-outline-variant bg-surface-container dark:bg-inverse-surface z-50 flex flex-col py-margin-base shadow-[4px_0px_20px_rgba(62,39,35,0.05)]">
+<div class="px-gutter mb-margin">
+<h1 class="font-headline-md text-headline-md text-on-surface dark:text-inverse-on-surface leading-tight">Dr. Julian Thorne</h1>
+<p class="font-label-lg text-label-lg text-on-surface-variant opacity-70">Professor of Media Archaeology</p>
+</div>
+<nav class="flex-1 flex flex-col gap-1">
+<a class="flex items-center gap-3 text-on-surface-variant hover:text-tertiary p-3 mx-2 hover:bg-tertiary-fixed-dim transition-all duration-300 rounded-lg group" href="#">
+<span class="material-symbols-outlined text-primary">history_edu</span>
+<span class="font-label-lg text-label-lg">Curriculum Vitae</span>
+</a>
+<a class="flex items-center gap-3 text-on-surface-variant hover:text-tertiary p-3 mx-2 hover:bg-tertiary-fixed-dim transition-all duration-300 rounded-lg group" href="#">
+<span class="material-symbols-outlined">library_books</span>
+<span class="font-label-lg text-label-lg">Research Archive</span>
+</a>
+<!-- Active State: Teaching Philosophy / Reflections -->
+<a class="flex items-center gap-3 bg-primary-container text-on-primary-container rounded-lg p-3 mx-2 transition-colors duration-200 relative shadow-sm scale-98 hover:translate-x-1" href="#">
+<span class="material-symbols-outlined" style="font-variation-settings: 'FILL' 1;">school</span>
+<span class="font-label-lg text-label-lg font-bold">Teaching Philosophy</span>
+<div class="active-tab-indicator"></div>
+</a>
+<a class="flex items-center gap-3 text-on-surface-variant hover:text-tertiary p-3 mx-2 hover:bg-tertiary-fixed-dim transition-all duration-300 rounded-lg group" href="#">
+<span class="material-symbols-outlined">auto_stories</span>
+<span class="font-label-lg text-label-lg">Creative Portfolio</span>
+</a>
+<a class="flex items-center gap-3 text-on-surface-variant hover:text-tertiary p-3 mx-2 hover:bg-tertiary-fixed-dim transition-all duration-300 rounded-lg group" href="#">
+<span class="material-symbols-outlined">mail</span>
+<span class="font-label-lg text-label-lg">Contact</span>
+</a>
+</nav>
+<div class="px-2 mt-auto mb-margin">
+<button class="w-full flex items-center justify-center gap-2 bg-primary text-on-primary font-label-lg text-label-lg py-3 rounded-lg hover:brightness-110 active:scale-95 transition-all">
+<span class="material-symbols-outlined text-[18px]">download</span>
+                Download CV
+            </button>
+</div>
+</aside>
+<!-- Main Canvas -->
+<main class="ml-64 min-h-screen flex flex-col bg-[url('https://www.transparenttextures.com/patterns/graph-paper.png')] bg-surface">
+<!-- Top App Bar -->
+<header class="docked full-width top-0 sticky z-40 bg-surface dark:bg-surface border-b border-outline-variant/30 px-gutter py-base flex justify-between items-center w-full shadow-sm">
+<div class="flex items-center gap-4">
+<span class="font-display text-display text-primary dark:text-inverse-primary tracking-tight">The Scholar's Ledger</span>
+</div>
+<div class="flex items-center gap-6">
+<div class="relative hidden lg:block">
+<input class="bg-surface-container-low border border-outline-variant/30 rounded-full py-2 px-10 text-body-md focus:ring-2 focus:ring-primary-container outline-none transition-all w-64" placeholder="Tìm kiếm tài liệu..." type="text"/>
+<span class="material-symbols-outlined absolute left-3 top-1/2 -translate-y-1/2 text-on-surface-variant text-[20px]">search</span>
+</div>
+<div class="flex items-center gap-4">
+<button class="text-on-surface-variant hover:text-secondary transition-all">
+<span class="material-symbols-outlined">notifications</span>
+</button>
+<button class="text-on-surface-variant hover:text-secondary transition-all">
+<span class="material-symbols-outlined">settings</span>
+</button>
+</div>
+</div>
+</header>
+<!-- Content Section -->
+<section class="flex-1 max-w-container-max mx-auto w-full px-gutter py-margin">
+<!-- Hero Hero Section following structure https://lh3.googleusercontent.com/aida-public/AB6AXuAT5WF1zKYxeiAuPB0wP9ed1_OOK_6pPcruMbEKnxqtPte-nm-oTM9RFlrsM9wriv1dsqeoqrD5qXKqq51iXVQ9LGBO-I83EMZGroSpI4PEQb3GoDz0V38q9DDR55syUh1kA6fK6hclktpv76QKIxl5XMMmt7bbO7nyu7nCjIZ1ad8LdcJIjy37cuDJfjM3sz1kT4IzSAIF--nCOZ_mAIpvzK-0c8A1yQpMXgU0gO7fyOgUqZ8ZQicrj2XGu8tzxUaLqVefLPj0A_Kr -->
+<div class="relative w-full h-[400px] rounded-xl overflow-hidden mb-margin paper-shadow border border-outline-variant/20">
+<img alt="Reflection visualization" class="w-full h-full object-cover" src="https://lh3.googleusercontent.com/aida-public/AB6AXuAT5WF1zKYxeiAuPB0wP9ed1_OOK_6pPcruMbEKnxqtPte-nm-oTM9RFlrsM9wriv1dsqeoqrD5qXKqq51iXVQ9LGBO-I83EMZGroSpI4PEQb3GoDz0V38q9DDR55syUh1kA6fK6hclktpv76QKIxl5XMMmt7bbO7nyu7nCjIZ1ad8LdcJIjy37cuDJfjM3sz1kT4IzSAIF--nCOZ_mAIpvzK-0c8A1yQpMXgU0gO7fyOgUqZ8ZQicrj2XGu8tzxUaLqVefLPj0A_Kr"/>
+<div class="absolute inset-0 bg-gradient-to-t from-on-surface/60 via-transparent to-transparent flex flex-col justify-end p-margin">
+<h2 class="font-display text-display text-surface-bright mb-2">Tổng kết &amp; Suy ngẫm</h2>
+<p class="font-body-lg text-body-lg text-surface-container-low max-w-2xl italic">
+                        "Nhìn lại hành trình học tập, những khó khăn đã trải qua và cách chúng ta chuyển hóa kiến thức thành trí tuệ thực hành."
+                    </p>
+</div>
+</div>
+<!-- Reflection Canvas (Paper Component) -->
+<div class="grid grid-cols-1 lg:grid-cols-12 gap-gutter relative">
+<!-- Main Journal Sheet -->
+<div class="lg:col-span-8 bg-[#FFFDFB] paper-shadow rounded-lg p-margin relative overflow-hidden border border-[#F5E6D3]">
+<!-- Decorative Dot Grid -->
+<div class="absolute inset-0 dot-grid pointer-events-none"></div>
+<!-- Pinned Decorative Element -->
+<div class="absolute -top-1 right-12 w-16 h-8 washi-tape shadow-sm z-10"></div>
+<!-- Section 01 -->
+<div class="relative z-10">
+<div class="flex items-baseline gap-4 mb-margin">
+<span class="font-display text-display text-primary-container opacity-90 leading-none">01</span>
+<h3 class="font-headline-lg text-headline-lg text-on-surface border-b-2 border-primary-container/20 pb-2 flex-1">
+                                Kiến thức &amp; Kỹ năng đã đạt được
+                            </h3>
+</div>
+<div class="space-y-6 text-on-surface-variant font-body-lg">
+<p class="first-letter:text-5xl first-letter:font-display first-letter:mr-3 first-letter:float-left first-letter:text-primary">
+                                Trong suốt hành trình nghiên cứu tại Học viện Thorne, tôi đã tích lũy được những hiểu biết sâu sắc về khảo cổ học truyền thông. Không chỉ dừng lại ở các lý thuyết khô khan, quá trình thực hành đã giúp tôi rèn luyện tư duy phản biện và khả năng giải mã các tầng văn hóa ẩn sau những vật phẩm công nghệ đã bị lãng quên.
+                            </p>
+<p>
+                                Quá trình này không hề dễ dàng. Những rào cản về mặt kỹ thuật khi phục dựng các thiết bị lưu trữ cổ điển đòi hỏi sự kiên nhẫn tột độ. Tuy nhiên, chính những khó khăn này đã giúp tôi nhận ra rằng: tri thức không chỉ nằm trong sách vở, mà nó còn hiện hữu trong chính những nỗ lực phục hồi và đối thoại với quá khứ.
+                            </p>
+<div class="bg-tertiary-fixed-dim/30 border-l-4 border-tertiary-fixed p-6 rounded-r-lg my-8 italic">
+                                "Sự học không phải là một đích đến, mà là một quá trình liên tục của việc gỡ bỏ những gì ta tưởng mình đã biết để đón nhận những chân lý mới mẻ và sâu sắc hơn."
+                            </div>
+<p>
+                                Tôi cảm thấy tự tin hơn trong việc sử dụng các công cụ phân tích dữ liệu lịch sử và kết hợp chúng với phương pháp dân tộc học hiện đại. Điều này tạo nên một tiền đề vững chắc cho những dự án nghiên cứu tiếp theo về di sản số của nhân loại.
+                            </p>
+</div>
+</div>
+<!-- Decorative Paperclip Placeholder (SVG simulated by CSS) -->
+<div class="absolute top-8 left-[-10px] w-8 h-20 border-2 border-outline/30 rounded-full opacity-20 pointer-events-none"></div>
+</div>
+<!-- Sidebar Context following https://lh3.googleusercontent.com/aida-public/AB6AXuDlWFxP1XzopthGJkF8HxtWL9Cu1zmWUygLRYSH8-xX5NS79zbACSprueDtWg9fxzfB2Vy2MmvtdMkQb8AHtKrcQZeK0HEHyGBo6satW5h4rjIV2l6gszMGbCl55TOGAt6lpiN_207sgf0WMDGmJrb-us9Ix9JXn-6rzN2VvBGr7SMjamhPaQx6__T0N8u0Rm_DEWHeRi0CIPr6IE7XYT82AlBdPDnSBYBz1BgZTUUYjc3GxrB5abHMEle0TyauxI76-FyrJEHoXMRp style asymmetry -->
+<aside class="lg:col-span-4 space-y-gutter">
+<!-- Context Card -->
+<div class="bg-surface-bright p-margin rounded-xl paper-shadow border border-outline-variant/20 rotate-1 transform hover:rotate-0 transition-transform duration-500">
+<div class="w-12 h-2 washi-tape bg-secondary-container mb-4 mx-auto rounded-full"></div>
+<h4 class="font-label-sm text-label-sm uppercase tracking-widest text-secondary mb-3">Thông tin lưu trữ</h4>
+<ul class="space-y-4">
+<li class="flex justify-between border-b border-outline-variant/20 pb-2">
+<span class="font-label-lg text-on-surface-variant">Ngày ghi chú:</span>
+<span class="font-body-md font-bold">14/10/2024</span>
+</li>
+<li class="flex justify-between border-b border-outline-variant/20 pb-2">
+<span class="font-label-lg text-on-surface-variant">Học kỳ:</span>
+<span class="font-body-md font-bold">Thu - Đông</span>
+</li>
+<li class="flex justify-between border-b border-outline-variant/20 pb-2">
+<span class="font-label-lg text-on-surface-variant">Trạng thái:</span>
+<span class="bg-primary-container/20 text-on-primary-container px-2 py-1 rounded text-[12px] font-bold">Đã hoàn tất</span>
+</li>
+</ul>
+</div>
+<!-- Side Note/Callout box in Mint Green -->
+<div class="bg-tertiary-fixed p-margin rounded-xl paper-shadow border border-tertiary/20 -rotate-2 transform hover:rotate-0 transition-transform duration-500">
+<h4 class="font-headline-md text-headline-md text-on-tertiary-fixed mb-4">Ghi chú bên lề</h4>
+<p class="font-body-md text-on-tertiary-fixed-variant italic">
+                            Đừng quên kiểm tra lại các tài liệu tham khảo trong kho lưu trữ số trước khi nộp báo cáo cuối cùng vào tháng 12. Cần đặc biệt chú ý đến các di bản của Friedrich Kittler.
+                        </p>
+<div class="mt-6 flex items-center gap-2 text-primary font-bold cursor-pointer group">
+<span class="font-label-lg underline decoration-2">Xem tài liệu đính kèm</span>
+<span class="material-symbols-outlined group-hover:translate-x-1 transition-transform">arrow_forward</span>
+</div>
+</div>
+<!-- Visual Context following IMAGE_8 logic -->
+<div class="bg-white p-2 rounded-lg paper-shadow border border-outline-variant/10">
+<div class="aspect-video w-full rounded overflow-hidden">
+<img alt="Historical context visual" class="w-full h-full object-cover grayscale hover:grayscale-0 transition-all duration-700" src="https://lh3.googleusercontent.com/aida-public/AB6AXuDlWFxP1XzopthGJkF8HxtWL9Cu1zmWUygLRYSH8-xX5NS79zbACSprueDtWg9fxzfB2Vy2MmvtdMkQb8AHtKrcQZeK0HEHyGBo6satW5h4rjIV2l6gszMGbCl55TOGAt6lpiN_207sgf0WMDGmJrb-us9Ix9JXn-6rzN2VvBGr7SMjamhPaQx6__T0N8u0Rm_DEWHeRi0CIPr6IE7XYT82AlBdPDnSBYBz1BgZTUUYjc3GxrB5abHMEle0TyauxI76-FyrJEHoXMRp"/>
+</div>
+<p class="font-label-sm text-[10px] text-center mt-2 text-on-surface-variant opacity-60">Hình minh họa: Không gian làm việc tại Thư viện Quốc gia (1984)</p>
+</div>
+</aside>
+</div>
+</section>
+<!-- Footer -->
+<footer class="w-full ml-64 w-[calc(100%-16rem)] border-t border-outline-variant/20 bg-surface-container-lowest dark:bg-surface-container-low mt-margin">
+<div class="flex flex-col md:flex-row justify-between items-center px-gutter py-margin max-w-container-max mx-auto">
+<div class="flex flex-col gap-2 mb-margin md:mb-0">
+<span class="font-headline-md text-headline-md text-primary tracking-tight">Thorne Archives</span>
+<p class="font-body-md text-on-surface-variant max-w-xs">© 2024 Thorne Academic Archives. Built with scholarly intent and focused on digital preservation.</p>
+</div>
+<div class="flex flex-wrap gap-6 items-center">
+<a class="font-label-sm text-label-sm text-on-surface-variant hover:text-primary underline transition-all active:scale-95" href="#">Institutional Repository</a>
+<a class="font-label-sm text-label-sm text-on-surface-variant hover:text-primary underline transition-all active:scale-95" href="#">Faculty Portal</a>
+<a class="font-label-sm text-label-sm text-on-surface-variant hover:text-primary underline transition-all active:scale-95" href="#">Accessibility Statement</a>
+<div class="flex gap-4 ml-4">
+<button class="w-8 h-8 rounded-full bg-secondary-fixed flex items-center justify-center text-on-secondary-fixed hover:bg-secondary transition-colors">
+<span class="material-symbols-outlined text-[18px]">share</span>
+</button>
+<button class="w-8 h-8 rounded-full bg-secondary-fixed flex items-center justify-center text-on-secondary-fixed hover:bg-secondary transition-colors">
+<span class="material-symbols-outlined text-[18px]">print</span>
+</button>
+</div>
+</div>
+</div>
+</footer>
+</main>
+<!-- Floating Action Button - suppressed as per mandate for detailed screens, but showing micro-interaction capability via JS if needed -->
+<div class="fixed bottom-margin right-margin opacity-0 translate-y-10 transition-all duration-300 pointer-events-none" id="scroll-to-top">
+<button class="w-14 h-14 bg-primary text-on-primary rounded-full shadow-lg flex items-center justify-center hover:scale-110 active:scale-95 transition-all">
+<span class="material-symbols-outlined">arrow_upward</span>
+</button>
+</div>
+<script>
+        // Micro-interactions and atmospheric effects
+        document.addEventListener('DOMContentLoaded', () => {
+            const scrollBtn = document.getElementById('scroll-to-top');
+            
+            window.addEventListener('scroll', () => {
+                if (window.scrollY > 300) {
+                    scrollBtn.classList.remove('opacity-0', 'translate-y-10', 'pointer-events-none');
+                } else {
+                    scrollBtn.classList.add('opacity-0', 'translate-y-10', 'pointer-events-none');
+                }
+            });
+
+            scrollBtn.addEventListener('click', () => {
+                window.scrollTo({ top: 0, behavior: 'smooth' });
+            });
+
+            // Subtle interaction for "paper" elements
+            const paperCards = document.querySelectorAll('.paper-shadow');
+            paperCards.forEach(card => {
+                card.addEventListener('mouseenter', () => {
+                    card.style.transform = card.style.transform + ' scale(1.01)';
+                    card.style.boxShadow = '0px 8px 30px rgba(62, 39, 35, 0.1)';
+                });
+                card.addEventListener('mouseleave', () => {
+                    card.style.transform = card.style.transform.replace(' scale(1.01)', '');
+                    card.style.boxShadow = '0px 4px 20px rgba(62, 39, 35, 0.05)';
+                });
+            });
+        });
+    </script>
+</body></html>

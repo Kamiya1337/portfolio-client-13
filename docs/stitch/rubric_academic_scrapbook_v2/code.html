@@ -1,0 +1,305 @@
+<!DOCTYPE html>
+
+<html class="light" lang="en"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>Assessment Matrix | Dr. Julian Thorne</title>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;600;700;900&amp;family=Plus+Jakarta+Sans:wght@400;500;600;700&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<script id="tailwind-config">tailwind.config = {darkMode: "class", theme: {extend: {colors: {"on-tertiary": "#ffffff", "inverse-surface": "#422a26", "on-tertiary-fixed": "#002204", "on-secondary-container": "#783c28", error: "#ba1a1a", "secondary-fixed-dim": "#ffb59e", "on-tertiary-container": "#00350a", "on-error-container": "#93000a", "surface-container": "#ffe9e5", "surface-container-highest": "#ffdad4", "surface-container-high": "#ffe2dd", "on-secondary": "#ffffff", "on-surface": "#2b1613", "on-background": "#2b1613", "tertiary-container": "#3ca846", "inverse-on-surface": "#ffedea", tertiary: "#006e1e", "secondary-fixed": "#ffdbd0", "on-error": "#ffffff", "surface-bright": "#fff8f6", "inverse-primary": "#ffb1c5", background: "#fff8f6", "on-primary-fixed-variant": "#8b0e45", "surface-tint": "#ab2c5d", "primary-fixed-dim": "#ffb1c5", "surface-variant": "#ffdad4", "on-secondary-fixed-variant": "#713623", "error-container": "#ffdad6", "surface-dim": "#f8d1cb", surface: "#fff8f6", "primary-fixed": "#ffd9e1", "secondary-container": "#fdaa90", "primary-container": "#f06292", "tertiary-fixed-dim": "#72dd74", primary: "#ab2c5d", "on-tertiary-fixed-variant": "#005314", outline: "#8a7176", "surface-container-lowest": "#ffffff", "on-primary": "#ffffff", secondary: "#8d4d38", "surface-container-low": "#fff0ee", "outline-variant": "#ddbfc5", "on-primary-fixed": "#3f001b", "on-surface-variant": "#574146", "on-primary-container": "#5e002b", "on-secondary-fixed": "#390c01", "tertiary-fixed": "#8efa8d"}, borderRadius: {DEFAULT: "0.25rem", lg: "0.5rem", xl: "0.75rem", full: "9999px"}, spacing: {base: "8px", "container-max": "1200px", gutter: "24px", margin: "32px"}, fontFamily: {"body-lg": ["Plus Jakarta Sans"], "headline-md": ["Playfair Display"], "headline-lg": ["Playfair Display"], "label-sm": ["Plus Jakarta Sans"], display: ["Playfair Display"], "headline-lg-mobile": ["Playfair Display"], "body-md": ["Plus Jakarta Sans"], "label-lg": ["Plus Jakarta Sans"], headline: ["Playfair Display"], body: ["Plus Jakarta Sans"], label: ["Plus Jakarta Sans"]}, fontSize: {"body-lg": ["18px", {lineHeight: "1.6", fontWeight: "400"}], "headline-md": ["24px", {lineHeight: "1.3", fontWeight: "600"}], "headline-lg": ["32px", {lineHeight: "1.2", fontWeight: "700"}], "label-sm": ["12px", {lineHeight: "1.2", letterSpacing: "0.08em", fontWeight: "700"}], display: ["48px", {lineHeight: "1.1", fontWeight: "700"}], "headline-lg-mobile": ["28px", {lineHeight: "1.2", fontWeight: "700"}], "body-md": ["16px", {lineHeight: "1.6", fontWeight: "400"}], "label-lg": ["14px", {lineHeight: "1.4", letterSpacing: "0.05em", fontWeight: "600"}]}}}};</script>
+<style>
+        .material-symbols-outlined {
+            font-variation-settings: 'FILL' 0, 'wght' 400, 'GRAD' 0, 'opsz' 24;
+        }
+        .paper-texture {
+            background-image: radial-gradient(#3E2723 0.5px, transparent 0.5px);
+            background-size: 16px 16px;
+            opacity: 0.05;
+        }
+        .graph-paper {
+            background-image: 
+                linear-gradient(to right, rgba(138, 113, 118, 0.1) 1px, transparent 1px),
+                linear-gradient(to bottom, rgba(138, 113, 118, 0.1) 1px, transparent 1px);
+            background-size: 20px 20px;
+        }
+        .shadow-soft {
+            box-shadow: 0px 4px 20px rgba(62, 39, 35, 0.05);
+        }
+        .washi-tape {
+            position: absolute;
+            top: -12px;
+            left: 50%;
+            transform: translateX(-50%) rotate(-1deg);
+            z-index: 10;
+        }
+    </style>
+</head>
+<body class="bg-surface-container-low text-on-surface font-body-md selection:bg-primary-container">
+<!-- Sidebar Navigation Shell -->
+<aside class="h-screen w-64 fixed left-0 top-0 border-r border-outline-variant bg-surface-container dark:bg-inverse-surface shadow-[4px_0px_20px_rgba(62,39,35,0.05)] flex flex-col py-8 z-50">
+<div class="px-6 mb-12">
+<h2 class="font-headline-md text-headline-md text-on-surface dark:text-inverse-on-surface leading-tight">Dr. Julian Thorne</h2>
+<p class="font-label-lg text-label-lg text-secondary mt-1">Professor of Media Archaeology</p>
+</div>
+<nav class="flex-grow space-y-2">
+<a class="flex items-center gap-3 text-on-surface-variant hover:text-tertiary p-3 mx-2 transition-colors duration-300 hover:bg-tertiary-fixed-dim rounded-lg group" href="#">
+<span class="material-symbols-outlined group-hover:scale-110 transition-transform">history_edu</span>
+<span class="font-label-lg text-label-lg">Curriculum Vitae</span>
+</a>
+<a class="flex items-center gap-3 bg-primary-container text-on-primary-container rounded-lg p-3 mx-2 transition-colors duration-200 shadow-sm scale-98 hover:translate-x-1" href="#">
+<span class="material-symbols-outlined" style="font-variation-settings: 'FILL' 1;">library_books</span>
+<span class="font-label-lg text-label-lg">Research Archive</span>
+</a>
+<a class="flex items-center gap-3 text-on-surface-variant hover:text-tertiary p-3 mx-2 transition-colors duration-300 hover:bg-tertiary-fixed-dim rounded-lg group" href="#">
+<span class="material-symbols-outlined group-hover:scale-110 transition-transform">school</span>
+<span class="font-label-lg text-label-lg">Teaching Philosophy</span>
+</a>
+<a class="flex items-center gap-3 text-on-surface-variant hover:text-tertiary p-3 mx-2 transition-colors duration-300 hover:bg-tertiary-fixed-dim rounded-lg group" href="#">
+<span class="material-symbols-outlined group-hover:scale-110 transition-transform">auto_stories</span>
+<span class="font-label-lg text-label-lg">Creative Portfolio</span>
+</a>
+<a class="flex items-center gap-3 text-on-surface-variant hover:text-tertiary p-3 mx-2 transition-colors duration-300 hover:bg-tertiary-fixed-dim rounded-lg group" href="#">
+<span class="material-symbols-outlined group-hover:scale-110 transition-transform">mail</span>
+<span class="font-label-lg text-label-lg">Contact</span>
+</a>
+</nav>
+<div class="px-4 mt-auto">
+<button class="w-full bg-primary text-on-primary font-label-lg text-label-lg py-4 rounded-xl shadow-lg hover:shadow-xl transition-all active:scale-95">
+                Download CV
+            </button>
+</div>
+</aside>
+<!-- Main Canvas -->
+<main class="ml-64 min-h-screen bg-surface-bright pb-margin">
+<!-- Top App Bar -->
+<header class="docked full-width top-0 sticky z-40 bg-[url('https://www.transparenttextures.com/patterns/graph-paper.png')] bg-surface border-b border-outline-variant/30 flex justify-between items-center w-full px-gutter py-base shadow-sm">
+<div class="flex items-center gap-4">
+<span class="font-display text-display text-primary tracking-tighter">The Scholar's Ledger</span>
+</div>
+<div class="flex items-center gap-6">
+<div class="relative hidden lg:block">
+<input class="bg-surface-container-lowest border border-outline-variant/50 rounded-full py-2 px-10 text-body-md focus:ring-2 focus:ring-primary/20 focus:border-primary outline-none transition-all w-64" placeholder="Search archives..." type="text"/>
+<span class="material-symbols-outlined absolute left-3 top-1/2 -translate-y-1/2 text-on-surface-variant">search</span>
+</div>
+<div class="flex items-center gap-4">
+<button class="p-2 text-on-surface-variant hover:text-primary transition-colors">
+<span class="material-symbols-outlined">notifications</span>
+</button>
+<button class="p-2 text-on-surface-variant hover:text-primary transition-colors">
+<span class="material-symbols-outlined">settings</span>
+</button>
+<div class="w-10 h-10 rounded-full bg-secondary-container overflow-hidden border border-outline-variant/50">
+<img class="w-full h-full object-cover" data-alt="A professional academic headshot of an elderly scholar with glasses, a tweed jacket, and a friendly, wise expression. The lighting is warm and intellectual, resembling a study environment with blurred bookshelves in the background. High-quality digital photography style with a soft-focus aesthetic." src="https://lh3.googleusercontent.com/aida-public/AB6AXuBDg11275NNic-OmOwmPlOYNDAIWOg9h8UfQ2Zrht-AY5RPWktaMo7Wj4h2VbjZ7OytiElMF26F5Q9trmriFKR_GfdM5p_734VdtW5GAY3lfN4nF5rtauJ2_9ki0a9yvlwSXUn0N3_8JBc2HIFpdVxs02ip-exh1h95dhSkm9h5tSy9Spvfcyk7uSDoFzBgM2lI6UQnd2E1JdCtTcQrax3FQ4HuOyHriW-IYeVG8ccGu2JlmQFyInolDKL-7ogEs6X3EG2iJT26uHsc"/>
+</div>
+</div>
+</div>
+</header>
+<!-- Content Area -->
+<div class="max-w-container-max mx-auto px-gutter pt-margin">
+<!-- Hero Block: Academic evaluation ledger -->
+<section class="relative rounded-3xl overflow-hidden mb-margin bg-primary-container text-on-primary-container p-12 shadow-soft group">
+<div class="absolute inset-0 bg-gradient-to-br from-primary to-primary-container opacity-90"></div>
+<div class="absolute right-0 top-0 h-full w-1/2 opacity-20 pointer-events-none overflow-hidden">
+<img class="w-full h-full object-cover mix-blend-overlay" src="https://lh3.googleusercontent.com/aida-public/AB6AXuBDTJg8MbsOpmOLwv18v3eJbRORL_2VupbdaSBdkQtllVYJfmS7u1ngYpPLkOImyTPaRPZoTNeO9-1cvPCIszMK3teSgCq7-o2QqS3pWstYjNJU953VJf2JULtcn6EJg4Vc_O-PmyzNWRN4QYKka_eCsdt3p22wjfjzq0fN1C4T7nNhc1uIOcpkQ0vcQwozPRP2RyVCEkY_6mgjh1dcJEd7rEvuv_1MxddkhvOkl03Ka4vU4a2ZdPSQmc4SU3Qepzvab3l9wk-3bLQI"/>
+</div>
+<div class="relative z-10 flex flex-col md:flex-row justify-between items-end gap-8">
+<div class="max-w-2xl">
+<div class="inline-flex items-center gap-2 bg-white/20 backdrop-blur-md px-3 py-1 rounded-full text-label-sm uppercase tracking-widest text-on-primary-container mb-6">
+<span class="material-symbols-outlined text-[14px]">verified</span>
+                            Scholarly Assessment
+                        </div>
+<h1 class="font-display text-5xl lg:text-6xl text-on-primary font-black mb-4 leading-none">Assessment Matrix</h1>
+<p class="font-body-lg text-body-lg text-on-primary-container/90 max-w-lg">
+                            Academic evaluation ledger for contemporary media studies. Detailed qualitative breakdown of performance across core disciplines.
+                        </p>
+</div>
+<div class="flex flex-col items-center bg-white/10 backdrop-blur-xl border border-white/20 rounded-2xl p-8 min-w-[200px]">
+<span class="font-label-sm text-label-sm text-on-primary/80 uppercase">Current Readiness</span>
+<div class="font-display text-7xl text-on-primary font-black mt-2">100<span class="text-3xl">%</span></div>
+<div class="mt-4 px-4 py-1.5 bg-on-tertiary-fixed text-tertiary-fixed rounded-full font-label-lg text-label-lg flex items-center gap-2">
+<span class="material-symbols-outlined text-sm">check_circle</span>
+                            HOÀN THIỆN
+                        </div>
+</div>
+</div>
+</section>
+<!-- Assessment Matrix Table/Grid -->
+<div class="grid grid-cols-1 gap-6 relative">
+<!-- Decorative Binder Clip -->
+<div class="absolute -top-6 right-12 z-20">
+<svg class="drop-shadow-sm" fill="none" height="48" viewbox="0 0 48 48" width="48" xmlns="http://www.w3.org/2000/svg">
+<rect fill="#3E2723" height="20" rx="2" width="24" x="12" y="10"></rect>
+<path d="M20 10V4C20 2.89543 20.8954 2 22 2H26C27.1046 2 28 2.89543 28 4V10" stroke="#8A7176" stroke-width="2"></path>
+</svg>
+</div>
+<!-- Matrix Rows (Cards) -->
+<!-- Criterion 01 -->
+<div class="group relative bg-surface-container-lowest rounded-xl p-8 border border-outline-variant/30 shadow-soft transition-all duration-300 hover:scale-[1.01] hover:shadow-lg overflow-hidden">
+<div class="paper-texture absolute inset-0"></div>
+<div class="absolute top-0 left-0 w-1 h-full bg-tertiary"></div>
+<!-- Washi Tape Accent -->
+<div class="washi-tape px-6 py-1 bg-secondary-container text-on-secondary-fixed font-label-sm uppercase rounded-sm shadow-sm rotate-1">
+                        Category 01
+                    </div>
+<div class="relative z-10 flex flex-col md:flex-row gap-8 items-start">
+<div class="w-16 h-16 flex-shrink-0 bg-surface-container flex items-center justify-center rounded-lg border border-outline-variant/20">
+<span class="font-display text-3xl text-secondary">01</span>
+</div>
+<div class="flex-grow">
+<div class="flex justify-between items-center mb-2">
+<h3 class="font-headline-md text-headline-md text-on-surface">Interface Design</h3>
+<span class="bg-surface-container-highest text-on-surface-variant px-3 py-1 rounded-full font-label-sm">High Fidelity</span>
+</div>
+<p class="text-on-surface-variant font-body-md mb-6 leading-relaxed max-w-3xl">
+                                Evaluation of spatial hierarchy, typography selection, and adherence to the scholarly aesthetic. Focuses on the "Scholarly, Nostalgic, and Creatively Organized" persona through tactile UI elements.
+                            </p>
+<!-- Mint Green Divider -->
+<div class="h-px w-full bg-tertiary-fixed-dim/40 mb-6"></div>
+<div class="grid grid-cols-1 sm:grid-cols-3 gap-6">
+<div>
+<span class="block font-label-sm text-secondary uppercase mb-1">Status</span>
+<span class="font-body-md text-on-surface flex items-center gap-2">
+<span class="w-2 h-2 rounded-full bg-secondary"></span> Exemplary
+                                    </span>
+</div>
+<div>
+<span class="block font-label-sm text-secondary uppercase mb-1">Weight</span>
+<span class="font-body-md text-on-surface">35% of total</span>
+</div>
+<div>
+<span class="block font-label-sm text-secondary uppercase mb-1">Last Review</span>
+<span class="font-body-md text-on-surface">24 Oct, 2024</span>
+</div>
+</div>
+</div>
+</div>
+</div>
+<!-- Criterion 02 -->
+<div class="group relative bg-surface-container-lowest rounded-xl p-8 border border-outline-variant/30 shadow-soft transition-all duration-300 hover:scale-[1.01] hover:shadow-lg overflow-hidden">
+<div class="paper-texture absolute inset-0"></div>
+<div class="absolute top-0 left-0 w-1 h-full bg-tertiary"></div>
+<div class="washi-tape px-6 py-1 bg-secondary-container text-on-secondary-fixed font-label-sm uppercase rounded-sm shadow-sm -rotate-1">
+                        Category 02
+                    </div>
+<div class="relative z-10 flex flex-col md:flex-row gap-8 items-start">
+<div class="w-16 h-16 flex-shrink-0 bg-surface-container flex items-center justify-center rounded-lg border border-outline-variant/20">
+<span class="font-display text-3xl text-secondary">02</span>
+</div>
+<div class="flex-grow">
+<div class="flex justify-between items-center mb-2">
+<h3 class="font-headline-md text-headline-md text-on-surface">Academic Content</h3>
+<span class="bg-surface-container-highest text-on-surface-variant px-3 py-1 rounded-full font-label-sm">In-depth Analysis</span>
+</div>
+<p class="text-on-surface-variant font-body-md mb-6 leading-relaxed max-w-3xl">
+                                Accuracy and relevance of media archaeology research. This criterion assesses the synthesis of archival data and its translation into pedagogical frameworks for higher education.
+                            </p>
+<div class="h-px w-full bg-tertiary-fixed-dim/40 mb-6"></div>
+<div class="grid grid-cols-1 sm:grid-cols-3 gap-6">
+<div>
+<span class="block font-label-sm text-secondary uppercase mb-1">Status</span>
+<span class="font-body-md text-on-surface flex items-center gap-2">
+<span class="w-2 h-2 rounded-full bg-secondary"></span> Exceptional
+                                    </span>
+</div>
+<div>
+<span class="block font-label-sm text-secondary uppercase mb-1">Weight</span>
+<span class="font-body-md text-on-surface">45% of total</span>
+</div>
+<div>
+<span class="block font-label-sm text-secondary uppercase mb-1">Last Review</span>
+<span class="font-body-md text-on-surface">18 Oct, 2024</span>
+</div>
+</div>
+</div>
+</div>
+</div>
+<!-- Criterion 03 -->
+<div class="group relative bg-surface-container-lowest rounded-xl p-8 border border-outline-variant/30 shadow-soft transition-all duration-300 hover:scale-[1.01] hover:shadow-lg overflow-hidden">
+<div class="paper-texture absolute inset-0"></div>
+<div class="absolute top-0 left-0 w-1 h-full bg-tertiary"></div>
+<div class="washi-tape px-6 py-1 bg-secondary-container text-on-secondary-fixed font-label-sm uppercase rounded-sm shadow-sm rotate-2">
+                        Category 03
+                    </div>
+<div class="relative z-10 flex flex-col md:flex-row gap-8 items-start">
+<div class="w-16 h-16 flex-shrink-0 bg-surface-container flex items-center justify-center rounded-lg border border-outline-variant/20">
+<span class="font-display text-3xl text-secondary">03</span>
+</div>
+<div class="flex-grow">
+<div class="flex justify-between items-center mb-2">
+<h3 class="font-headline-md text-headline-md text-on-surface">Evidence Quality</h3>
+<span class="bg-surface-container-highest text-on-surface-variant px-3 py-1 rounded-full font-label-sm">Primary Sources</span>
+</div>
+<p class="text-on-surface-variant font-body-md mb-6 leading-relaxed max-w-3xl">
+                                Validity of citation and the robust nature of supporting documentation. Verified through the Thorne Archive methodology for cross-referencing analog artifacts.
+                            </p>
+<div class="h-px w-full bg-tertiary-fixed-dim/40 mb-6"></div>
+<div class="grid grid-cols-1 sm:grid-cols-3 gap-6">
+<div>
+<span class="block font-label-sm text-secondary uppercase mb-1">Status</span>
+<span class="font-body-md text-on-surface flex items-center gap-2">
+<span class="w-2 h-2 rounded-full bg-secondary"></span> Verified
+                                    </span>
+</div>
+<div>
+<span class="block font-label-sm text-secondary uppercase mb-1">Weight</span>
+<span class="font-body-md text-on-surface">20% of total</span>
+</div>
+<div>
+<span class="block font-label-sm text-secondary uppercase mb-1">Last Review</span>
+<span class="font-body-md text-on-surface">12 Oct, 2024</span>
+</div>
+</div>
+</div>
+</div>
+</div>
+</div>
+<!-- Bento Content Block: Visual Supporting Data -->
+<section class="mt-margin grid grid-cols-1 md:grid-cols-3 gap-6">
+<div class="md:col-span-2 relative h-80 rounded-2xl overflow-hidden shadow-soft border border-outline-variant/20">
+<img class="w-full h-full object-cover" src="https://lh3.googleusercontent.com/aida-public/AB6AXuDSyyi_9wFPfahLicm8a-dR5BNjPz9VqJhl_YBjfC189sW4dtpBoVDMOYcOqfn7rY5dse7iUyOk1GJkgikI42S4bjoSsTVmYbS83TWjDd_xp0cosPrBtiX67mFakiYL97AHk-29OQYoQ_BShvMDH1RxGN6474cQ9Jqd79PCpugAo1RUe3MYe09N3rz78oxca-GtkAmBvjpOuEToXRPaaDeQiEK6lM5hSxatSlhQFtHysYuDZPXWLDU0A4bNZbPRCSc9Ex7Y0uXvEfnG"/>
+<div class="absolute inset-0 bg-gradient-to-t from-on-surface/80 via-transparent to-transparent"></div>
+<div class="absolute bottom-6 left-6 text-white">
+<h4 class="font-headline-md text-headline-md">Visual Archive Overview</h4>
+<p class="font-body-md opacity-90">Cross-platform validation of media artifacts.</p>
+</div>
+</div>
+<div class="bg-surface-container-highest rounded-2xl p-8 flex flex-col justify-center items-center text-center shadow-soft border border-outline-variant/30 relative">
+<div class="graph-paper absolute inset-0 opacity-20 pointer-events-none"></div>
+<span class="material-symbols-outlined text-primary text-5xl mb-4" style="font-variation-settings: 'FILL' 1;">history_edu</span>
+<h4 class="font-headline-md text-headline-md mb-2">Final Certification</h4>
+<p class="font-body-md text-on-surface-variant mb-6">The evaluation of this portfolio is complete and meets all archival standards.</p>
+<button class="px-6 py-2 border-2 border-primary text-primary font-label-lg rounded-full hover:bg-primary hover:text-white transition-all">View Certificate</button>
+</div>
+</section>
+</div>
+<!-- Footer Shell -->
+<footer class="w-full border-t border-outline-variant/20 bg-surface-container-lowest mt-margin">
+<div class="max-w-container-max mx-auto px-gutter py-margin flex flex-col md:flex-row justify-between items-center">
+<div class="mb-4 md:mb-0">
+<span class="font-headline-md text-headline-md text-primary">Thorne Academic Archives</span>
+<p class="font-body-md text-on-surface-variant mt-1">© 2024 Thorne Academic Archives. Built with scholarly intent.</p>
+</div>
+<div class="flex gap-8">
+<a class="font-label-sm text-on-surface-variant hover:text-primary transition-all" href="#">Institutional Repository</a>
+<a class="font-label-sm text-on-surface-variant hover:text-primary transition-all" href="#">Faculty Portal</a>
+<a class="font-label-sm text-on-surface-variant hover:text-primary transition-all" href="#">Accessibility Statement</a>
+</div>
+</div>
+</footer>
+</main>
+<script>
+        // Micro-interactions for the matrix cards
+        document.querySelectorAll('.group.relative.bg-surface-container-lowest').forEach(card => {
+            card.addEventListener('mouseenter', () => {
+                // Subtle random rotation for scrapbook effect
+                const rotation = (Math.random() * 0.4 - 0.2).toFixed(2);
+                card.style.transform = `scale(1.01) rotate(${rotation}deg)`;
+            });
+            card.addEventListener('mouseleave', () => {
+                card.style.transform = `scale(1) rotate(0deg)`;
+            });
+        });
+    </script>
+</body></html>
