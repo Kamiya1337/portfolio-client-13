@@ -32,7 +32,7 @@ export const portfolioData = {
       evidenceImg: "/images/Bài 1.png",
       driveLink: "https://drive.google.com/drive/folders/1T-1d79JzW-RTtkYGhRu6jhkO-MHuPbsO",
       report: "/docs/Bài 1.pdf",
-      status: "Đang hoàn thiện"
+      status: "Đã hoàn thành"
     },
     {
       id: 2,
@@ -45,7 +45,7 @@ export const portfolioData = {
       evidenceImg: "/images/Bài 2.png",
       driveLink: "https://drive.google.com/drive/folders/1T-1d79JzW-RTtkYGhRu6jhkO-MHuPbsO",
       report: "/docs/Bài 2.pdf",
-      status: "Đang hoàn thiện"
+      status: "Đã hoàn thành"
     },
     {
       id: 3,
@@ -58,7 +58,7 @@ export const portfolioData = {
       evidenceImg: "/images/Bài 3.png",
       driveLink: "https://drive.google.com/drive/folders/1T-1d79JzW-RTtkYGhRu6jhkO-MHuPbsO",
       report: "/docs/Bài 3.pdf",
-      status: "Đang hoàn thiện"
+      status: "Đã hoàn thành"
     },
     {
       id: 4,
@@ -71,7 +71,7 @@ export const portfolioData = {
       evidenceImg: "/images/Bài 4.png",
       driveLink: "https://drive.google.com/drive/folders/1T-1d79JzW-RTtkYGhRu6jhkO-MHuPbsO",
       report: "/docs/Bài 4.pdf",
-      status: "Đang hoàn thiện"
+      status: "Đã hoàn thành"
     },
     {
       id: 5,
@@ -84,7 +84,7 @@ export const portfolioData = {
       evidenceImg: "/images/Bài 5.png",
       driveLink: "https://drive.google.com/drive/folders/1T-1d79JzW-RTtkYGhRu6jhkO-MHuPbsO",
       report: "/docs/Bài 5.pdf",
-      status: "Đang hoàn thiện"
+      status: "Đã hoàn thành"
     },
     {
       id: 6,
@@ -97,16 +97,16 @@ export const portfolioData = {
       evidenceImg: "/images/Bài 6.png",
       driveLink: "https://drive.google.com/drive/folders/1T-1d79JzW-RTtkYGhRu6jhkO-MHuPbsO",
       report: "/docs/Bài 6.pdf",
-      status: "Đang hoàn thiện"
+      status: "Đã hoàn thành"
     }
   ],
   rubric: [
-    { criteria: "Thiết kế và cấu trúc Portfolio", excellent: "Chuyên nghiệp, sáng tạo, điều hướng tốt, UI/UX hiện đại.", status: "Hoàn thiện 90%", action: "Bổ sung ảnh minh họa thực tế" },
-    { criteria: "Bài 1: Quản lý tệp/thư mục", excellent: "Cấu trúc tối ưu, quy tắc đặt tên rõ ràng, minh họa sắc nét.", status: "Chưa có ảnh", action: "Chụp ảnh màn hình Drive/Máy tính" },
-    { criteria: "Bài 2: Tìm kiếm & Đánh giá", excellent: "Bảng đánh giá CRAAP chi tiết, dùng toán tử nâng cao hiệu quả.", status: "Đang viết báo cáo", action: "Hoàn thiện file PDF báo cáo CRAAP" },
-    { criteria: "Bài 3: Viết Prompt hiệu quả", excellent: "So sánh rõ ràng trước/sau, phân tích lỗi và cải tiến sâu sắc.", status: "Thiếu dữ liệu", action: "Chụp ảnh màn hình đoạn chat với AI" },
-    { criteria: "Bài 4: Hợp tác trực tuyến", excellent: "Minh chứng rõ việc chia task, họp nhóm và quản lý tiến độ.", status: "Thiếu dữ liệu", action: "Chụp ảnh Trello/Notion nhóm" },
-    { criteria: "Bài 5: Sáng tạo nội dung với AI", excellent: "Sản phẩm đẹp, sáng tạo, trích dẫn rõ phần nào dùng AI.", status: "Chưa có sản phẩm", action: "Upload video/hình ảnh hoàn thiện" },
-    { criteria: "Bài 6: AI có trách nhiệm", excellent: "Bộ nguyên tắc cá nhân chặt chẽ, tư duy phản biện cao.", status: "Đang soạn thảo", action: "Viết chi tiết bộ 5 nguyên tắc ra Word" },
+    { criteria: "Thiết kế và cấu trúc Portfolio", excellent: "Chuyên nghiệp, sáng tạo, điều hướng tốt, UI/UX hiện đại.", status: "Hoàn thành 100%", action: "Đã bổ sung hình ảnh minh họa thực tế" },
+    { criteria: "Bài 1: Quản lý tệp/thư mục", excellent: "Cấu trúc tối ưu, quy tắc đặt tên rõ ràng, minh họa sắc nét.", status: "Hoàn thành 100%", action: "Đã chụp và lưu minh chứng cấu trúc cây thư mục" },
+    { criteria: "Bài 2: Tìm kiếm & Đánh giá", excellent: "Bảng đánh giá CRAAP chi tiết, dùng toán tử nâng cao hiệu quả.", status: "Hoàn thành 100%", action: "Đã nộp và liên kết báo cáo CRAAP" },
+    { criteria: "Bài 3: Viết Prompt hiệu quả", excellent: "So sánh rõ ràng trước/sau, phân tích lỗi và cải tiến sâu sắc.", status: "Hoàn thành 100%", action: "Đã thêm ảnh minh chứng đoạn chat AI" },
+    { criteria: "Bài 4: Hợp tác trực tuyến", excellent: "Minh chứng rõ việc chia task, họp nhóm và quản lý tiến độ.", status: "Hoàn thành 100%", action: "Đã chụp và liên kết bảng Kanban/Notion" },
+    { criteria: "Bài 5: Sáng tạo nội dung với AI", excellent: "Sản phẩm đẹp, sáng tạo, trích dẫn rõ phần nào dùng AI.", status: "Hoàn thành 100%", action: "Đã hoàn thiện sản phẩm và upload video minh chứng" },
+    { criteria: "Bài 6: AI có trách nhiệm", excellent: "Bộ nguyên tắc cá nhân chặt chẽ, tư duy phản biện cao.", status: "Hoàn thành 100%", action: "Đã hoàn thành bộ nguyên tắc đạo đức AI" },
   ]
 };
